@@ -1,0 +1,107 @@
+.whole_body{
+    height: 100vh;
+    width: 100%;
+    display: flex;
+}
+
+.first{
+    height:80vh ;
+    width: 70%;
+    background-color: antiquewhite;
+    
+}
+
+.topp{
+    height:8vh;
+    width: 100%;
+    background-color:bisque;
+    display: flex;
+}
+.d{
+    font-weight: bolder;
+   padding-top: 20px;
+   padding-left: 20px;
+}
+.searchbar{
+    padding-top:19px;
+    margin-left:50vh;
+
+}
+.profile{
+    
+    padding-left:13px;
+    padding-top:13px;
+    border-radius: 80px;
+   color: rgb(195, 224, 250);
+}
+.circle{
+    height: 45px;
+    width:45px;
+    background-color: blue;
+    border-radius: 50%;
+    margin-top: 1vh;
+    margin-left:55vh;
+    margin-right:1vh;
+   
+}
+.card{
+    height: 20vh;
+    width:100%;
+    background-color: cadetblue;
+    display: flex;
+    gap: 30px;
+}
+.mack{
+    height: 15vh;
+    width: 30vh;
+    border-radius: 10px;
+    background-color: beige;
+    margin-left:30px;
+    margin-top: 20px;
+}
+
+.sony{
+    height: 15vh;
+    width: 30vh;
+    border-radius: 10px;
+    background-color: beige;
+    margin-left:15px;
+    margin-top: 20px;
+}
+.ipad{
+    height: 15vh;
+    width: 30vh;
+    border-radius: 10px;
+    background-color: beige;
+    margin-left:15px;
+    margin-top: 20px;
+}
+.left{
+    height: 80vh;
+    width:30%;
+    background-color: rgb(15, 100, 100);
+}
+.t{
+    font-weight: bold;
+    font-family: 'Courier New', Courier, monospace;
+    font-size: medium;
+    margin-left: 10px;
+    margin-top: 15px;
+    color: aliceblue;
+}
+.li{
+    margin-left: 10px;
+}
+
+.dd{
+    margin-left: 10px;
+    color:white;
+
+}
+ .ee{
+    margin-top:65vh;
+    margin-left: 25vh;
+    height: 2vh;
+    width:5vh;
+    background-color: rgb(95, 15, 71);
+ }

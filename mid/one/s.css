@@ -1,0 +1,49 @@
+.whole{
+    height: 100vh;
+    width: 100%;
+    background-color: rgb(255, 253, 253);
+}
+.top{
+    color: #3f46a4;
+    font-size: larger;
+    position: relative;
+    left: 5vh;
+
+}
+.colora{
+    background-color: #eceff4;
+}
+.to{
+    display: flex;
+    height:5vh ;
+    width:100%;
+}
+.lastbar{
+    
+    display: flex;
+    gap: 10px;
+    position: relative;
+    left: 50vh; 
+
+}
+.lay{
+    height:95vh;
+    width:100%;
+}
+.inside{
+    position: relative;
+  height: 88vh;
+  width:96%;
+  top: 4vh;
+  left:2%;
+    background-color: #c4d4f0;
+    box-shadow:40px;
+    border-radius:10px;
+    
+}
+.right{
+    position: relative;
+    height:88vh;
+    width:55%;
+    background-color: aquamarine;
+}

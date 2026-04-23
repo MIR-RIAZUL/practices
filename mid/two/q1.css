@@ -1,0 +1,119 @@
+
+.ca{
+    background-color:#C1CDFF
+}
+.c3{
+    background-color:#EBEBEB
+}
+.c4{
+    background-color:#FEBD57
+}
+.c5{
+    background-color:#9EFE1E
+}
+.c6{
+    background-color:#F93536
+    
+}
+.c1{
+    background-color:#536FFE
+}
+
+.white{
+    background-color: white;
+}
+.whole{
+    height:100vh;
+    width:100%;
+
+}
+.top{
+    height: 5vh;
+    width:100%;
+}
+.main{
+    height:95vh;
+    width:100%;
+}
+
+.text{
+    height:10vh;
+    width:100%;
+}
+.th{
+    height: 22vh;
+    margin-left:10px;
+    width:100%;
+    display: flex;
+    gap:10px;
+}
+.one{
+   
+    height: 20vh;
+    width:35%;
+    
+}
+
+.to{
+    height: 20vh;
+    width:30%;
+    display: flex;
+    flex-direction: column;
+    gap:10px;
+   
+
+}
+
+.te{
+    height: 20vh;
+    width:30%;
+
+}
+.rr{
+    height: 5vh;
+    width:100%;
+}
+
+.d{
+    height:25vh;
+    width: 100%;
+    display:flex;
+    margin-left:10px;
+    gap:20px;
+}
+.w{
+    
+    height:20vh;
+    width:30%;
+}
+.up{
+
+    height: 10vh;
+    width:100%;
+}
+
+.down{
+
+    height: 10vh;
+    width:100%;
+}
+
+.pad{
+    padding: 10px;
+}
+.ro{
+    border-radius: 30px;
+}
+.progress-container {
+  width: 100%;
+  height: 20px;
+  background-color: #ddd;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.progress-bar {
+  width: 50%; /* change this value */
+  height: 100%;
+  background-color: #4CAF50;
+}
